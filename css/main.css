@@ -174,19 +174,19 @@
 
 @keyframes slideshow {
   0% {
-    background-image: url(https://drive.google.com/uc?export=view&id=1AoxMnv2OXQSbV768X8AF-WXJ6S55x-2g);
+    background-image: url(../images/self-intro.png);
   }
   45% {
-    background-image: url(https://drive.google.com/uc?export=view&id=1AoxMnv2OXQSbV768X8AF-WXJ6S55x-2g);
+    background-image: url(../images/self-intro.png);
   }
   50% {
-    background-image: url(https://drive.google.com/uc?export=view&id=1nsUz0AsIm0M2UwNGQaCcKFpAmqTi0F5n);
+    background-image: url(../images/home-content-cover.jpg);
   }
   95% {
-    background-image: url(https://drive.google.com/uc?export=view&id=1nsUz0AsIm0M2UwNGQaCcKFpAmqTi0F5n);
+    background-image: url(../images/home-content-cover.jpg);
   }
   100% {
-    background-image: url(https://drive.google.com/uc?export=view&id=1AoxMnv2OXQSbV768X8AF-WXJ6S55x-2g);
+    background-image: url(../images/self-intro.png);
   }
 }
 
